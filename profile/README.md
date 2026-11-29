@@ -209,6 +209,8 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Runcurves Training Run Comparer](https://github.com/Cenius-ai/runcurves-training-run-comparer-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/runcurves-training-run-comparer?ref=gh&utm_campaign=runcurves-training-run-comparer-webapp)
+- [Stocklens Warehouse Pick Lists](https://github.com/Cenius-ai/stocklens-warehouse-pick-lists-vite) — open-source monitoring dashboard in Vite · [remix](https://cenius.ai/marketplace/p/stocklens-warehouse-pick-lists?ref=gh&utm_campaign=stocklens-warehouse-pick-lists-vite)
 - [Readscore Readability Analyzer](https://github.com/Cenius-ai/readscore-readability-analyzer-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/readscore-readability-analyzer?ref=gh&utm_campaign=readscore-readability-analyzer-webapp)
 - [Huddlecast Async Standup](https://github.com/Cenius-ai/huddlecast-async-standup-nodejs) — open-source monitoring dashboard in Node.js · [remix](https://cenius.ai/marketplace/p/huddlecast-async-standup?ref=gh&utm_campaign=huddlecast-async-standup-nodejs)
 - [Kafkalens Topic Browser](https://github.com/Cenius-ai/kafkalens-topic-browser-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/kafkalens-topic-browser?ref=gh&utm_campaign=kafkalens-topic-browser-webapp)
@@ -433,6 +435,7 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [PedalGrid](https://github.com/Cenius-ai/pedalgrid-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/pedalgrid?ref=gh&utm_campaign=pedalgrid-webapp)
 - [BezelCue](https://github.com/Cenius-ai/bezelcue-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/bezelcue?ref=gh&utm_campaign=bezelcue-webapp)
 - [GaugeGrove](https://github.com/Cenius-ai/gaugegrove-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/gaugegrove?ref=gh&utm_campaign=gaugegrove-webapp)
 - [PebbleSort](https://github.com/Cenius-ai/pebblesort-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/pebblesort?ref=gh&utm_campaign=pebblesort-webapp)
