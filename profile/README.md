@@ -431,6 +431,8 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [BezelCue](https://github.com/Cenius-ai/bezelcue-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/bezelcue?ref=gh&utm_campaign=bezelcue-webapp)
+- [GaugeGrove](https://github.com/Cenius-ai/gaugegrove-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/gaugegrove?ref=gh&utm_campaign=gaugegrove-webapp)
 - [PebbleSort](https://github.com/Cenius-ai/pebblesort-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/pebblesort?ref=gh&utm_campaign=pebblesort-webapp)
 - [KubbsTally](https://github.com/Cenius-ai/kubbstally-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/kubbstally?ref=gh&utm_campaign=kubbstally-webapp)
 - [SloydBench](https://github.com/Cenius-ai/sloydbench-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/sloydbench?ref=gh&utm_campaign=sloydbench-webapp)
