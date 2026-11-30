@@ -332,6 +332,7 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
+- [Narrowcast Audiobook Library Shelf](https://github.com/Cenius-ai/narrowcast-audiobook-library-shelf-fastapi) — open-source book music player app in FastAPI · [remix](https://cenius.ai/marketplace/p/narrowcast-audiobook-library-shelf?ref=gh&utm_campaign=narrowcast-audiobook-library-shelf-fastapi)
 - [Beanbrew Coffee Journal](https://github.com/Cenius-ai/beanbrew-coffee-journal-nodejs) — open-source recipe manager in Node.js · [remix](https://cenius.ai/marketplace/p/beanbrew-coffee-journal?ref=gh&utm_campaign=beanbrew-coffee-journal-nodejs)
 - [Mealgrid Weekly Meal Planner](https://github.com/Cenius-ai/mealgrid-weekly-meal-planner-fastapi) — open-source recipe manager in FastAPI · [remix](https://cenius.ai/marketplace/p/mealgrid-weekly-meal-planner?ref=gh&utm_campaign=mealgrid-weekly-meal-planner-fastapi)
 - [Feedharbor Offline RSS Reader](https://github.com/Cenius-ai/feedharbor-offline-rss-reader-flask) — open-source blog platform in Flask · [remix](https://cenius.ai/marketplace/p/feedharbor-offline-rss-reader?ref=gh&utm_campaign=feedharbor-offline-rss-reader-flask)
