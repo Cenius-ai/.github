@@ -435,6 +435,7 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [StipuleSort](https://github.com/Cenius-ai/stipulesort-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/stipulesort?ref=gh&utm_campaign=stipulesort-webapp)
 - [PedalGrid](https://github.com/Cenius-ai/pedalgrid-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/pedalgrid?ref=gh&utm_campaign=pedalgrid-webapp)
 - [BezelCue](https://github.com/Cenius-ai/bezelcue-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/bezelcue?ref=gh&utm_campaign=bezelcue-webapp)
 - [GaugeGrove](https://github.com/Cenius-ai/gaugegrove-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/gaugegrove?ref=gh&utm_campaign=gaugegrove-webapp)
