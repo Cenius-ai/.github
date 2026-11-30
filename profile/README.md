@@ -23,6 +23,7 @@
 
 _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status pages._
 
+- [Sendrift Newsletter Campaign Sender](https://github.com/Cenius-ai/sendrift-newsletter-campaign-sender-django) — open-source web application in Django · [remix](https://cenius.ai/marketplace/p/sendrift-newsletter-campaign-sender?ref=gh&utm_campaign=sendrift-newsletter-campaign-sender-django)
 - [Yakeword Keyphrase Extractor](https://github.com/Cenius-ai/yakeword-keyphrase-extractor-webapp) — open-source web application in Full-stack app · [remix](https://cenius.ai/marketplace/p/yakeword-keyphrase-extractor?ref=gh&utm_campaign=yakeword-keyphrase-extractor-webapp)
 - [Deskline Requester Ticket Inbox](https://github.com/Cenius-ai/deskline-requester-ticket-inbox-django) — open-source CRM system in Django · [remix](https://cenius.ai/marketplace/p/deskline-requester-ticket-inbox?ref=gh&utm_campaign=deskline-requester-ticket-inbox-django)
 - [Releasesmith Changelog Generator](https://github.com/Cenius-ai/releasesmith-changelog-generator-fastapi) — open-source web application in FastAPI · [remix](https://cenius.ai/marketplace/p/releasesmith-changelog-generator?ref=gh&utm_campaign=releasesmith-changelog-generator-fastapi)
@@ -209,6 +210,7 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Lingoforge Translation String Workbench](https://github.com/Cenius-ai/lingoforge-translation-string-workbench-flask) — open-source monitoring dashboard in Flask · [remix](https://cenius.ai/marketplace/p/lingoforge-translation-string-workbench?ref=gh&utm_campaign=lingoforge-translation-string-workbench-flask)
 - [Runcurves Training Run Comparer](https://github.com/Cenius-ai/runcurves-training-run-comparer-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/runcurves-training-run-comparer?ref=gh&utm_campaign=runcurves-training-run-comparer-webapp)
 - [Stocklens Warehouse Pick Lists](https://github.com/Cenius-ai/stocklens-warehouse-pick-lists-vite) — open-source monitoring dashboard in Vite · [remix](https://cenius.ai/marketplace/p/stocklens-warehouse-pick-lists?ref=gh&utm_campaign=stocklens-warehouse-pick-lists-vite)
 - [Readscore Readability Analyzer](https://github.com/Cenius-ai/readscore-readability-analyzer-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/readscore-readability-analyzer?ref=gh&utm_campaign=readscore-readability-analyzer-webapp)
