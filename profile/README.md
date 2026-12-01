@@ -438,6 +438,8 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [BuntingFold](https://github.com/Cenius-ai/buntingfold-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/buntingfold?ref=gh&utm_campaign=buntingfold-webapp)
+- [ChineGauge](https://github.com/Cenius-ai/chinegauge-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/chinegauge?ref=gh&utm_campaign=chinegauge-webapp)
 - [StipuleSort](https://github.com/Cenius-ai/stipulesort-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/stipulesort?ref=gh&utm_campaign=stipulesort-webapp)
 - [PedalGrid](https://github.com/Cenius-ai/pedalgrid-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/pedalgrid?ref=gh&utm_campaign=pedalgrid-webapp)
 - [BezelCue](https://github.com/Cenius-ai/bezelcue-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/bezelcue?ref=gh&utm_campaign=bezelcue-webapp)
