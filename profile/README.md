@@ -438,6 +438,8 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [MoltGrid](https://github.com/Cenius-ai/moltgrid-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/moltgrid?ref=gh&utm_campaign=moltgrid-webapp)
+- [TieOffBook](https://github.com/Cenius-ai/tieoffbook-webapp) — open-source book command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/tieoffbook?ref=gh&utm_campaign=tieoffbook-webapp)
 - [BuntingFold](https://github.com/Cenius-ai/buntingfold-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/buntingfold?ref=gh&utm_campaign=buntingfold-webapp)
 - [ChineGauge](https://github.com/Cenius-ai/chinegauge-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/chinegauge?ref=gh&utm_campaign=chinegauge-webapp)
 - [StipuleSort](https://github.com/Cenius-ai/stipulesort-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/stipulesort?ref=gh&utm_campaign=stipulesort-webapp)
