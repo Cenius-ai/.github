@@ -438,6 +438,7 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [BeadBay](https://github.com/Cenius-ai/beadbay-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/beadbay?ref=gh&utm_campaign=beadbay-webapp)
 - [CairnCast](https://github.com/Cenius-ai/cairncast-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/cairncast?ref=gh&utm_campaign=cairncast-webapp)
 - [MoltGrid](https://github.com/Cenius-ai/moltgrid-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/moltgrid?ref=gh&utm_campaign=moltgrid-webapp)
 - [TieOffBook](https://github.com/Cenius-ai/tieoffbook-webapp) — open-source book command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/tieoffbook?ref=gh&utm_campaign=tieoffbook-webapp)
