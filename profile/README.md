@@ -438,6 +438,8 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [HollowNeedle](https://github.com/Cenius-ai/hollowneedle-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/hollowneedle?ref=gh&utm_campaign=hollowneedle-webapp)
+- [InkwellLedger](https://github.com/Cenius-ai/inkwellledger-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/inkwellledger?ref=gh&utm_campaign=inkwellledger-webapp)
 - [YardageEye](https://github.com/Cenius-ai/yardageeye-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/yardageeye?ref=gh&utm_campaign=yardageeye-webapp)
 - [BeadBay](https://github.com/Cenius-ai/beadbay-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/beadbay?ref=gh&utm_campaign=beadbay-webapp)
 - [CairnCast](https://github.com/Cenius-ai/cairncast-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/cairncast?ref=gh&utm_campaign=cairncast-webapp)
