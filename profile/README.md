@@ -438,6 +438,8 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [TuftGauge](https://github.com/Cenius-ai/tuftgauge-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/tuftgauge?ref=gh&utm_campaign=tuftgauge-webapp)
+- [BankrollMark](https://github.com/Cenius-ai/bankrollmark-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/bankrollmark?ref=gh&utm_campaign=bankrollmark-webapp)
 - [HollowNeedle](https://github.com/Cenius-ai/hollowneedle-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/hollowneedle?ref=gh&utm_campaign=hollowneedle-webapp)
 - [InkwellLedger](https://github.com/Cenius-ai/inkwellledger-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/inkwellledger?ref=gh&utm_campaign=inkwellledger-webapp)
 - [YardageEye](https://github.com/Cenius-ai/yardageeye-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/yardageeye?ref=gh&utm_campaign=yardageeye-webapp)
