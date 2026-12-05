@@ -210,6 +210,7 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Pantrykeep Household Stock Keeper](https://github.com/Cenius-ai/pantrykeep-household-stock-keeper-fastapi) — open-source monitoring dashboard in FastAPI · [remix](https://cenius.ai/marketplace/p/pantrykeep-household-stock-keeper?ref=gh&utm_campaign=pantrykeep-household-stock-keeper-fastapi)
 - [Lingoforge Translation String Workbench](https://github.com/Cenius-ai/lingoforge-translation-string-workbench-flask) — open-source monitoring dashboard in Flask · [remix](https://cenius.ai/marketplace/p/lingoforge-translation-string-workbench?ref=gh&utm_campaign=lingoforge-translation-string-workbench-flask)
 - [Runcurves Training Run Comparer](https://github.com/Cenius-ai/runcurves-training-run-comparer-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/runcurves-training-run-comparer?ref=gh&utm_campaign=runcurves-training-run-comparer-webapp)
 - [Stocklens Warehouse Pick Lists](https://github.com/Cenius-ai/stocklens-warehouse-pick-lists-vite) — open-source monitoring dashboard in Vite · [remix](https://cenius.ai/marketplace/p/stocklens-warehouse-pick-lists?ref=gh&utm_campaign=stocklens-warehouse-pick-lists-vite)
@@ -305,6 +306,7 @@ _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
 _Budgeting apps, crypto trackers and money dashboards._
 
+- [Folioview](https://github.com/Cenius-ai/folioview-webapp) — open-source personal finance tracker in Full-stack app · [remix](https://cenius.ai/marketplace/p/folioview?ref=gh&utm_campaign=folioview-webapp)
 - [Spendflow Expense Reports](https://github.com/Cenius-ai/spendflow-expense-reports-vite) — open-source expense personal finance tracker in Vite · [remix](https://cenius.ai/marketplace/p/spendflow-expense-reports?ref=gh&utm_campaign=spendflow-expense-reports-vite)
 - [Renewly Subscription Tracker](https://github.com/Cenius-ai/renewly-subscription-tracker-fastapi) — open-source personal finance tracker in FastAPI · [remix](https://cenius.ai/marketplace/p/renewly-subscription-tracker?ref=gh&utm_campaign=renewly-subscription-tracker-fastapi)
 - [Meridian — Personal Finance Dashboard](https://github.com/Cenius-ai/meridian-personal-finance-dashboard-webapp) — open-source expense personal finance tracker in Full-stack app · [remix](https://cenius.ai/marketplace/p/meridian-personal-finance-dashboard?ref=gh&utm_campaign=meridian-personal-finance-dashboard-webapp)
