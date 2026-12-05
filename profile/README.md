@@ -23,6 +23,7 @@
 
 _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status pages._
 
+- [Rackmap Data Center Inventory](https://github.com/Cenius-ai/rackmap-data-center-inventory-django) — open-source admin panel in Django · [remix](https://cenius.ai/marketplace/p/rackmap-data-center-inventory?ref=gh&utm_campaign=rackmap-data-center-inventory-django)
 - [Sendrift Newsletter Campaign Sender](https://github.com/Cenius-ai/sendrift-newsletter-campaign-sender-django) — open-source web application in Django · [remix](https://cenius.ai/marketplace/p/sendrift-newsletter-campaign-sender?ref=gh&utm_campaign=sendrift-newsletter-campaign-sender-django)
 - [Yakeword Keyphrase Extractor](https://github.com/Cenius-ai/yakeword-keyphrase-extractor-webapp) — open-source web application in Full-stack app · [remix](https://cenius.ai/marketplace/p/yakeword-keyphrase-extractor?ref=gh&utm_campaign=yakeword-keyphrase-extractor-webapp)
 - [Deskline Requester Ticket Inbox](https://github.com/Cenius-ai/deskline-requester-ticket-inbox-django) — open-source CRM system in Django · [remix](https://cenius.ai/marketplace/p/deskline-requester-ticket-inbox?ref=gh&utm_campaign=deskline-requester-ticket-inbox-django)
