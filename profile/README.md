@@ -441,6 +441,7 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [TackBoard](https://github.com/Cenius-ai/tackboard-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/tackboard?ref=gh&utm_campaign=tackboard-webapp)
 - [CrucibleBatch](https://github.com/Cenius-ai/cruciblebatch-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/cruciblebatch?ref=gh&utm_campaign=cruciblebatch-webapp)
 - [TuftGauge](https://github.com/Cenius-ai/tuftgauge-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/tuftgauge?ref=gh&utm_campaign=tuftgauge-webapp)
 - [BankrollMark](https://github.com/Cenius-ai/bankrollmark-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/bankrollmark?ref=gh&utm_campaign=bankrollmark-webapp)
