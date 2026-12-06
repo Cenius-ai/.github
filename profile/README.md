@@ -441,6 +441,8 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [HullGauge](https://github.com/Cenius-ai/hullgauge-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/hullgauge?ref=gh&utm_campaign=hullgauge-webapp)
+- [TesseraCount](https://github.com/Cenius-ai/tesseracount-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/tesseracount?ref=gh&utm_campaign=tesseracount-webapp)
 - [Ostrakon](https://github.com/Cenius-ai/ostrakon-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/ostrakon?ref=gh&utm_campaign=ostrakon-webapp)
 - [CaskProof](https://github.com/Cenius-ai/caskproof-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/caskproof?ref=gh&utm_campaign=caskproof-webapp)
 - [MoltChart](https://github.com/Cenius-ai/moltchart-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/moltchart?ref=gh&utm_campaign=moltchart-webapp)
