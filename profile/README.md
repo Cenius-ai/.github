@@ -441,6 +441,7 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [BloomIndex](https://github.com/Cenius-ai/bloomindex-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/bloomindex?ref=gh&utm_campaign=bloomindex-webapp)
 - [SundialDial](https://github.com/Cenius-ai/sundialdial-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/sundialdial?ref=gh&utm_campaign=sundialdial-webapp)
 - [FellBark](https://github.com/Cenius-ai/fellbark-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/fellbark?ref=gh&utm_campaign=fellbark-webapp)
 - [HullGauge](https://github.com/Cenius-ai/hullgauge-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/hullgauge?ref=gh&utm_campaign=hullgauge-webapp)
