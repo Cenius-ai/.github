@@ -441,6 +441,8 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [PlotTwist](https://github.com/Cenius-ai/plottwist-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/plottwist?ref=gh&utm_campaign=plottwist-webapp)
+- [DyePot](https://github.com/Cenius-ai/dyepot-webapp) — open-source plant command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/dyepot?ref=gh&utm_campaign=dyepot-webapp)
 - [MolarMix](https://github.com/Cenius-ai/molarmix-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/molarmix?ref=gh&utm_campaign=molarmix-webapp)
 - [StoneCount](https://github.com/Cenius-ai/stonecount-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/stonecount?ref=gh&utm_campaign=stonecount-webapp)
 - [RotorTally](https://github.com/Cenius-ai/rotortally-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/rotortally?ref=gh&utm_campaign=rotortally-webapp)
