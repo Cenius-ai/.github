@@ -441,6 +441,7 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [BellowsCalc](https://github.com/Cenius-ai/bellowscalc-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/bellowscalc?ref=gh&utm_campaign=bellowscalc-webapp)
 - [PermitPier](https://github.com/Cenius-ai/permitpier-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/permitpier?ref=gh&utm_campaign=permitpier-webapp)
 - [StomaSort](https://github.com/Cenius-ai/stomasort-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/stomasort?ref=gh&utm_campaign=stomasort-webapp)
 - [GooseGaggle](https://github.com/Cenius-ai/goosegaggle-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/goosegaggle?ref=gh&utm_campaign=goosegaggle-webapp)
