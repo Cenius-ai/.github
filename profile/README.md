@@ -441,6 +441,8 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [StaveGrain](https://github.com/Cenius-ai/stavegrain-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/stavegrain?ref=gh&utm_campaign=stavegrain-webapp)
+- [SoleGrip](https://github.com/Cenius-ai/solegrip-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/solegrip?ref=gh&utm_campaign=solegrip-webapp)
 - [BellowsCalc](https://github.com/Cenius-ai/bellowscalc-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/bellowscalc?ref=gh&utm_campaign=bellowscalc-webapp)
 - [PermitPier](https://github.com/Cenius-ai/permitpier-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/permitpier?ref=gh&utm_campaign=permitpier-webapp)
 - [StomaSort](https://github.com/Cenius-ai/stomasort-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/stomasort?ref=gh&utm_campaign=stomasort-webapp)
