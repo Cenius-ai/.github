@@ -441,6 +441,7 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [Loomgauge](https://github.com/Cenius-ai/loomgauge-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/loomgauge?ref=gh&utm_campaign=loomgauge-webapp)
 - [RatlineLog](https://github.com/Cenius-ai/ratlinelog-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/ratlinelog?ref=gh&utm_campaign=ratlinelog-webapp)
 - [VaneSight](https://github.com/Cenius-ai/vanesight-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/vanesight?ref=gh&utm_campaign=vanesight-webapp)
 - [KnotTension](https://github.com/Cenius-ai/knottension-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/knottension?ref=gh&utm_campaign=knottension-webapp)
