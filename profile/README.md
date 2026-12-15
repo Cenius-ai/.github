@@ -441,6 +441,8 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [Podstave](https://github.com/Cenius-ai/podstave-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/podstave?ref=gh&utm_campaign=podstave-webapp)
+- [Goadspark](https://github.com/Cenius-ai/goadspark-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/goadspark?ref=gh&utm_campaign=goadspark-webapp)
 - [Rivetspine](https://github.com/Cenius-ai/rivetspine-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/rivetspine?ref=gh&utm_campaign=rivetspine-webapp)
 - [Loomgauge](https://github.com/Cenius-ai/loomgauge-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/loomgauge?ref=gh&utm_campaign=loomgauge-webapp)
 - [RatlineLog](https://github.com/Cenius-ai/ratlinelog-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/ratlinelog?ref=gh&utm_campaign=ratlinelog-webapp)
