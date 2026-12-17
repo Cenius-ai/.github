@@ -441,6 +441,8 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
+- [Mossband](https://github.com/Cenius-ai/mossband-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/mossband?ref=gh&utm_campaign=mossband-webapp)
+- [Quillmargin](https://github.com/Cenius-ai/quillmargin-webapp) — open-source recipe command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/quillmargin?ref=gh&utm_campaign=quillmargin-webapp)
 - [ScleraSplit](https://github.com/Cenius-ai/sclerasplit-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/sclerasplit?ref=gh&utm_campaign=sclerasplit-webapp)
 - [FathomFleet](https://github.com/Cenius-ai/fathomfleet-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/fathomfleet?ref=gh&utm_campaign=fathomfleet-webapp)
 - [RidgelineCrop](https://github.com/Cenius-ai/ridgelinecrop-webapp) — open-source command-line tool in Full-stack app · [remix](https://cenius.ai/marketplace/p/ridgelinecrop?ref=gh&utm_campaign=ridgelinecrop-webapp)
