@@ -130,6 +130,7 @@ _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
 _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
+- [Glazewright Cone Chart](https://github.com/Cenius-ai/glazewright-cone-chart-vite) — open-source recipe knowledge base app in Vite · [remix](https://cenius.ai/marketplace/p/glazewright-cone-chart?ref=gh&utm_campaign=glazewright-cone-chart-vite)
 - [Applytrack Job Hunt Tracker](https://github.com/Cenius-ai/applytrack-job-hunt-tracker-nodejs) — open-source kanban board in Node.js · [remix](https://cenius.ai/marketplace/p/applytrack-job-hunt-tracker?ref=gh&utm_campaign=applytrack-job-hunt-tracker-nodejs)
 - [Metashelf Data Catalog](https://github.com/Cenius-ai/metashelf-data-catalog-vlang) — open-source knowledge base app in V · [remix](https://cenius.ai/marketplace/p/metashelf-data-catalog?ref=gh&utm_campaign=metashelf-data-catalog-vlang)
 - [Lineagemap Model Docs](https://github.com/Cenius-ai/lineagemap-model-docs-vlang) — open-source knowledge base app in V · [remix](https://cenius.ai/marketplace/p/lineagemap-model-docs?ref=gh&utm_campaign=lineagemap-model-docs-vlang)
