@@ -216,6 +216,8 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Pactboard Contract Test Broker](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala) — open-source monitoring dashboard in Scala · [remix](https://cenius.ai/marketplace/p/pactboard-contract-test-broker?ref=gh&utm_campaign=pactboard-contract-test-broker-scala)
+- [Ferrylane](https://github.com/Cenius-ai/ferrylane-phoenix) — open-source monitoring dashboard in Elixir/Phoenix · [remix](https://cenius.ai/marketplace/p/ferrylane?ref=gh&utm_campaign=ferrylane-phoenix)
 - [Heartbeat Sentinel Cron Monitor](https://github.com/Cenius-ai/heartbeat-sentinel-cron-monitor-golang) — open-source monitoring dashboard in Go · [remix](https://cenius.ai/marketplace/p/heartbeat-sentinel-cron-monitor?ref=gh&utm_campaign=heartbeat-sentinel-cron-monitor-golang)
 - [Driftwatch Config Drift Auditor](https://github.com/Cenius-ai/driftwatch-config-drift-auditor-kotlin) — open-source monitoring dashboard in Kotlin/Ktor · [remix](https://cenius.ai/marketplace/p/driftwatch-config-drift-auditor?ref=gh&utm_campaign=driftwatch-config-drift-auditor-kotlin)
 - [Sheepdog Trial Run Sheet](https://github.com/Cenius-ai/sheepdog-trial-run-sheet-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/sheepdog-trial-run-sheet?ref=gh&utm_campaign=sheepdog-trial-run-sheet-webapp)
@@ -345,6 +347,7 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
+- [Inkwell Dev Blog Theme](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro) — open-source garden blog platform in Astro · [remix](https://cenius.ai/marketplace/p/inkwell-dev-blog-theme?ref=gh&utm_campaign=inkwell-dev-blog-theme-astro)
 - [Quillpath Product Docs Portal](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro) — open-source documentation site in Astro · [remix](https://cenius.ai/marketplace/p/quillpath-product-docs-portal?ref=gh&utm_campaign=quillpath-product-docs-portal-astro)
 - [Bytejournal Developer Writing Community](https://github.com/Cenius-ai/bytejournal-developer-writing-community-rails) — open-source bookmark blog platform in Ruby on Rails · [remix](https://cenius.ai/marketplace/p/bytejournal-developer-writing-community?ref=gh&utm_campaign=bytejournal-developer-writing-community-rails)
 - [Narrowcast Audiobook Library Shelf](https://github.com/Cenius-ai/narrowcast-audiobook-library-shelf-fastapi) — open-source book music player app in FastAPI · [remix](https://cenius.ai/marketplace/p/narrowcast-audiobook-library-shelf?ref=gh&utm_campaign=narrowcast-audiobook-library-shelf-fastapi)
