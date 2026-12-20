@@ -23,6 +23,7 @@
 
 _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status pages._
 
+- [Rsvpkit Event Guest List](https://github.com/Cenius-ai/rsvpkit-event-guest-list-php) — open-source CRM system in PHP · [remix](https://cenius.ai/marketplace/p/rsvpkit-event-guest-list?ref=gh&utm_campaign=rsvpkit-event-guest-list-php)
 - [Rackmap Data Center Inventory](https://github.com/Cenius-ai/rackmap-data-center-inventory-django) — open-source admin panel in Django · [remix](https://cenius.ai/marketplace/p/rackmap-data-center-inventory?ref=gh&utm_campaign=rackmap-data-center-inventory-django)
 - [Sendrift Newsletter Campaign Sender](https://github.com/Cenius-ai/sendrift-newsletter-campaign-sender-django) — open-source web application in Django · [remix](https://cenius.ai/marketplace/p/sendrift-newsletter-campaign-sender?ref=gh&utm_campaign=sendrift-newsletter-campaign-sender-django)
 - [Yakeword Keyphrase Extractor](https://github.com/Cenius-ai/yakeword-keyphrase-extractor-webapp) — open-source web application in Full-stack app · [remix](https://cenius.ai/marketplace/p/yakeword-keyphrase-extractor?ref=gh&utm_campaign=yakeword-keyphrase-extractor-webapp)
@@ -213,6 +214,7 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Sheepdog Trial Run Sheet](https://github.com/Cenius-ai/sheepdog-trial-run-sheet-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/sheepdog-trial-run-sheet?ref=gh&utm_campaign=sheepdog-trial-run-sheet-webapp)
 - [Glassblowing Studio Kiln Rota](https://github.com/Cenius-ai/glassblowing-studio-kiln-rota-flask) — open-source book monitoring dashboard in Flask · [remix](https://cenius.ai/marketplace/p/glassblowing-studio-kiln-rota?ref=gh&utm_campaign=glassblowing-studio-kiln-rota-flask)
 - [Logsift Structured Log Explorer](https://github.com/Cenius-ai/logsift-structured-log-explorer-golang) — open-source monitoring dashboard in Go · [remix](https://cenius.ai/marketplace/p/logsift-structured-log-explorer?ref=gh&utm_campaign=logsift-structured-log-explorer-golang)
 - [Pantrykeep Household Stock Keeper](https://github.com/Cenius-ai/pantrykeep-household-stock-keeper-fastapi) — open-source monitoring dashboard in FastAPI · [remix](https://cenius.ai/marketplace/p/pantrykeep-household-stock-keeper?ref=gh&utm_campaign=pantrykeep-household-stock-keeper-fastapi)
@@ -339,6 +341,7 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
+- [Bytejournal Developer Writing Community](https://github.com/Cenius-ai/bytejournal-developer-writing-community-rails) — open-source bookmark blog platform in Ruby on Rails · [remix](https://cenius.ai/marketplace/p/bytejournal-developer-writing-community?ref=gh&utm_campaign=bytejournal-developer-writing-community-rails)
 - [Narrowcast Audiobook Library Shelf](https://github.com/Cenius-ai/narrowcast-audiobook-library-shelf-fastapi) — open-source book music player app in FastAPI · [remix](https://cenius.ai/marketplace/p/narrowcast-audiobook-library-shelf?ref=gh&utm_campaign=narrowcast-audiobook-library-shelf-fastapi)
 - [Beanbrew Coffee Journal](https://github.com/Cenius-ai/beanbrew-coffee-journal-nodejs) — open-source recipe manager in Node.js · [remix](https://cenius.ai/marketplace/p/beanbrew-coffee-journal?ref=gh&utm_campaign=beanbrew-coffee-journal-nodejs)
 - [Mealgrid Weekly Meal Planner](https://github.com/Cenius-ai/mealgrid-weekly-meal-planner-fastapi) — open-source recipe manager in FastAPI · [remix](https://cenius.ai/marketplace/p/mealgrid-weekly-meal-planner?ref=gh&utm_campaign=mealgrid-weekly-meal-planner-fastapi)
