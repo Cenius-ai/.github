@@ -219,6 +219,8 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Retainr Cohort Explorer](https://github.com/Cenius-ai/retainr-cohort-explorer-julia) — open-source monitoring dashboard in Julia · [remix](https://cenius.ai/marketplace/p/retainr-cohort-explorer?ref=gh&utm_campaign=retainr-cohort-explorer-julia)
+- [Sinkhole Ad Block Query Log](https://github.com/Cenius-ai/sinkhole-ad-block-query-log-golang) — open-source monitoring dashboard in Go · [remix](https://cenius.ai/marketplace/p/sinkhole-ad-block-query-log?ref=gh&utm_campaign=sinkhole-ad-block-query-log-golang)
 - [Letterpress Print Shop Orders](https://github.com/Cenius-ai/letterpress-print-shop-orders-golang) — open-source book monitoring dashboard in Go · [remix](https://cenius.ai/marketplace/p/letterpress-print-shop-orders?ref=gh&utm_campaign=letterpress-print-shop-orders-golang)
 - [Chargelog EV Trip Logbook — Phoenix LiveView EV Logbook](https://github.com/Cenius-ai/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook) — open-source book monitoring dashboard in Elixir/Phoenix · [remix](https://cenius.ai/marketplace/p/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook?ref=gh&utm_campaign=chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook)
 - [Pactboard Contract Test Broker](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala) — open-source monitoring dashboard in Scala · [remix](https://cenius.ai/marketplace/p/pactboard-contract-test-broker?ref=gh&utm_campaign=pactboard-contract-test-broker-scala)
@@ -440,6 +442,7 @@ _Social feeds, forums, chat and community platforms._
 
 _Learning platforms, flashcards and knowledge tools._
 
+- [Knotbook](https://github.com/Cenius-ai/knotbook-python) — open-source book learning platform in Python · [remix](https://cenius.ai/marketplace/p/knotbook?ref=gh&utm_campaign=knotbook-python)
 - [Constella](https://github.com/Cenius-ai/constella-python) — open-source learning platform in Python · [remix](https://cenius.ai/marketplace/p/constella?ref=gh&utm_campaign=constella-python)
 - [Slate](https://github.com/Cenius-ai/slate-astro-2) — open-source pet learning platform in Astro · [remix](https://cenius.ai/marketplace/p/slate-3?ref=gh&utm_campaign=slate-astro-2)
 - [Ridge Language Flashcards](https://github.com/Cenius-ai/ridge-language-flashcards-golang) — open-source pet learning platform in Go · [remix](https://cenius.ai/marketplace/p/ridge-language-flashcards?ref=gh&utm_campaign=ridge-language-flashcards-golang)
