@@ -130,6 +130,7 @@ _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
 _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
+- [Shelfwiki Team Knowledge Books](https://github.com/Cenius-ai/shelfwiki-team-knowledge-books-vlang) — open-source book knowledge base app in V · [remix](https://cenius.ai/marketplace/p/shelfwiki-team-knowledge-books?ref=gh&utm_campaign=shelfwiki-team-knowledge-books-vlang)
 - [Glazewright Cone Chart](https://github.com/Cenius-ai/glazewright-cone-chart-vite) — open-source recipe knowledge base app in Vite · [remix](https://cenius.ai/marketplace/p/glazewright-cone-chart?ref=gh&utm_campaign=glazewright-cone-chart-vite)
 - [Applytrack Job Hunt Tracker](https://github.com/Cenius-ai/applytrack-job-hunt-tracker-nodejs) — open-source kanban board in Node.js · [remix](https://cenius.ai/marketplace/p/applytrack-job-hunt-tracker?ref=gh&utm_campaign=applytrack-job-hunt-tracker-nodejs)
 - [Metashelf Data Catalog](https://github.com/Cenius-ai/metashelf-data-catalog-vlang) — open-source knowledge base app in V · [remix](https://cenius.ai/marketplace/p/metashelf-data-catalog?ref=gh&utm_campaign=metashelf-data-catalog-vlang)
@@ -212,6 +213,8 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Glassblowing Studio Kiln Rota](https://github.com/Cenius-ai/glassblowing-studio-kiln-rota-flask) — open-source book monitoring dashboard in Flask · [remix](https://cenius.ai/marketplace/p/glassblowing-studio-kiln-rota?ref=gh&utm_campaign=glassblowing-studio-kiln-rota-flask)
+- [Logsift Structured Log Explorer](https://github.com/Cenius-ai/logsift-structured-log-explorer-golang) — open-source monitoring dashboard in Go · [remix](https://cenius.ai/marketplace/p/logsift-structured-log-explorer?ref=gh&utm_campaign=logsift-structured-log-explorer-golang)
 - [Pantrykeep Household Stock Keeper](https://github.com/Cenius-ai/pantrykeep-household-stock-keeper-fastapi) — open-source monitoring dashboard in FastAPI · [remix](https://cenius.ai/marketplace/p/pantrykeep-household-stock-keeper?ref=gh&utm_campaign=pantrykeep-household-stock-keeper-fastapi)
 - [Lingoforge Translation String Workbench](https://github.com/Cenius-ai/lingoforge-translation-string-workbench-flask) — open-source monitoring dashboard in Flask · [remix](https://cenius.ai/marketplace/p/lingoforge-translation-string-workbench?ref=gh&utm_campaign=lingoforge-translation-string-workbench-flask)
 - [Runcurves Training Run Comparer](https://github.com/Cenius-ai/runcurves-training-run-comparer-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/runcurves-training-run-comparer?ref=gh&utm_campaign=runcurves-training-run-comparer-webapp)
