@@ -95,6 +95,7 @@ _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status 
 
 _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
+- [Sewing Bee Pattern Swap](https://github.com/Cenius-ai/sewing-bee-pattern-swap-spring-boot) — open-source marketplace platform in Spring Boot · [remix](https://cenius.ai/marketplace/p/sewing-bee-pattern-swap?ref=gh&utm_campaign=sewing-bee-pattern-swap-spring-boot)
 - [Stagehand](https://github.com/Cenius-ai/stagehand-phoenix) — open-source appointment scheduling system in Elixir/Phoenix · [remix](https://cenius.ai/marketplace/p/stagehand?ref=gh&utm_campaign=stagehand-phoenix)
 - [Zonebuddy Meeting Time Planner](https://github.com/Cenius-ai/zonebuddy-meeting-time-planner-nodejs) — open-source appointment scheduling system in Node.js · [remix](https://cenius.ai/marketplace/p/zonebuddy-meeting-time-planner?ref=gh&utm_campaign=zonebuddy-meeting-time-planner-nodejs)
 - [Allotment Water Rota Planner](https://github.com/Cenius-ai/allotment-water-rota-planner-nodejs) — open-source appointment scheduling system in Node.js · [remix](https://cenius.ai/marketplace/p/allotment-water-rota-planner?ref=gh&utm_campaign=allotment-water-rota-planner-nodejs)
@@ -218,6 +219,7 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Letterpress Print Shop Orders](https://github.com/Cenius-ai/letterpress-print-shop-orders-golang) — open-source book monitoring dashboard in Go · [remix](https://cenius.ai/marketplace/p/letterpress-print-shop-orders?ref=gh&utm_campaign=letterpress-print-shop-orders-golang)
 - [Chargelog EV Trip Logbook — Phoenix LiveView EV Logbook](https://github.com/Cenius-ai/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook) — open-source book monitoring dashboard in Elixir/Phoenix · [remix](https://cenius.ai/marketplace/p/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook?ref=gh&utm_campaign=chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook)
 - [Pactboard Contract Test Broker](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala) — open-source monitoring dashboard in Scala · [remix](https://cenius.ai/marketplace/p/pactboard-contract-test-broker?ref=gh&utm_campaign=pactboard-contract-test-broker-scala)
 - [Ferrylane](https://github.com/Cenius-ai/ferrylane-phoenix) — open-source monitoring dashboard in Elixir/Phoenix · [remix](https://cenius.ai/marketplace/p/ferrylane?ref=gh&utm_campaign=ferrylane-phoenix)
@@ -350,6 +352,7 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
+- [Dyehouse](https://github.com/Cenius-ai/dyehouse-fastapi) — open-source recipe manager in FastAPI · [remix](https://cenius.ai/marketplace/p/dyehouse?ref=gh&utm_campaign=dyehouse-fastapi)
 - [Inkwell Dev Blog Theme](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro) — open-source garden blog platform in Astro · [remix](https://cenius.ai/marketplace/p/inkwell-dev-blog-theme?ref=gh&utm_campaign=inkwell-dev-blog-theme-astro)
 - [Quillpath Product Docs Portal](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro) — open-source documentation site in Astro · [remix](https://cenius.ai/marketplace/p/quillpath-product-docs-portal?ref=gh&utm_campaign=quillpath-product-docs-portal-astro)
 - [Bytejournal Developer Writing Community](https://github.com/Cenius-ai/bytejournal-developer-writing-community-rails) — open-source bookmark blog platform in Ruby on Rails · [remix](https://cenius.ai/marketplace/p/bytejournal-developer-writing-community?ref=gh&utm_campaign=bytejournal-developer-writing-community-rails)
