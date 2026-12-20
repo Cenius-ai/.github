@@ -94,6 +94,7 @@ _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status 
 
 _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
+- [Stagehand](https://github.com/Cenius-ai/stagehand-phoenix) — open-source appointment scheduling system in Elixir/Phoenix · [remix](https://cenius.ai/marketplace/p/stagehand?ref=gh&utm_campaign=stagehand-phoenix)
 - [Zonebuddy Meeting Time Planner](https://github.com/Cenius-ai/zonebuddy-meeting-time-planner-nodejs) — open-source appointment scheduling system in Node.js · [remix](https://cenius.ai/marketplace/p/zonebuddy-meeting-time-planner?ref=gh&utm_campaign=zonebuddy-meeting-time-planner-nodejs)
 - [Allotment Water Rota Planner](https://github.com/Cenius-ai/allotment-water-rota-planner-nodejs) — open-source appointment scheduling system in Node.js · [remix](https://cenius.ai/marketplace/p/allotment-water-rota-planner?ref=gh&utm_campaign=allotment-water-rota-planner-nodejs)
 - [Ferry Timetable Notice Board](https://github.com/Cenius-ai/ferry-timetable-notice-board-nodejs) — open-source book appointment scheduling system in Node.js · [remix](https://cenius.ai/marketplace/p/ferry-timetable-notice-board?ref=gh&utm_campaign=ferry-timetable-notice-board-nodejs)
@@ -215,6 +216,7 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Heartbeat Sentinel Cron Monitor](https://github.com/Cenius-ai/heartbeat-sentinel-cron-monitor-golang) — open-source monitoring dashboard in Go · [remix](https://cenius.ai/marketplace/p/heartbeat-sentinel-cron-monitor?ref=gh&utm_campaign=heartbeat-sentinel-cron-monitor-golang)
 - [Driftwatch Config Drift Auditor](https://github.com/Cenius-ai/driftwatch-config-drift-auditor-kotlin) — open-source monitoring dashboard in Kotlin/Ktor · [remix](https://cenius.ai/marketplace/p/driftwatch-config-drift-auditor?ref=gh&utm_campaign=driftwatch-config-drift-auditor-kotlin)
 - [Sheepdog Trial Run Sheet](https://github.com/Cenius-ai/sheepdog-trial-run-sheet-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/sheepdog-trial-run-sheet?ref=gh&utm_campaign=sheepdog-trial-run-sheet-webapp)
 - [Glassblowing Studio Kiln Rota](https://github.com/Cenius-ai/glassblowing-studio-kiln-rota-flask) — open-source book monitoring dashboard in Flask · [remix](https://cenius.ai/marketplace/p/glassblowing-studio-kiln-rota?ref=gh&utm_campaign=glassblowing-studio-kiln-rota-flask)
@@ -429,6 +431,7 @@ _Social feeds, forums, chat and community platforms._
 
 _Learning platforms, flashcards and knowledge tools._
 
+- [Constella](https://github.com/Cenius-ai/constella-python) — open-source learning platform in Python · [remix](https://cenius.ai/marketplace/p/constella?ref=gh&utm_campaign=constella-python)
 - [Slate](https://github.com/Cenius-ai/slate-astro-2) — open-source pet learning platform in Astro · [remix](https://cenius.ai/marketplace/p/slate-3?ref=gh&utm_campaign=slate-astro-2)
 - [Ridge Language Flashcards](https://github.com/Cenius-ai/ridge-language-flashcards-golang) — open-source pet learning platform in Go · [remix](https://cenius.ai/marketplace/p/ridge-language-flashcards?ref=gh&utm_campaign=ridge-language-flashcards-golang)
 - [Ridge — Spaced Repetition Flashcards](https://github.com/Cenius-ai/ridge-spaced-repetition-flashcards-golang) — open-source pet learning platform in Go · [remix](https://cenius.ai/marketplace/p/ridge-spaced-repetition-flashcards?ref=gh&utm_campaign=ridge-spaced-repetition-flashcards-golang)
