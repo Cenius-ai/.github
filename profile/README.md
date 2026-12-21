@@ -96,6 +96,8 @@ _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status 
 
 _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
+- [Stampbook](https://github.com/Cenius-ai/stampbook-webapp) — open-source book marketplace platform in Full-stack app · [remix](https://cenius.ai/marketplace/p/stampbook?ref=gh&utm_campaign=stampbook-webapp)
+- [Taskclock Scheduled Jobs UI](https://github.com/Cenius-ai/taskclock-scheduled-jobs-ui-webapp) — open-source appointment scheduling system in Full-stack app · [remix](https://cenius.ai/marketplace/p/taskclock-scheduled-jobs-ui?ref=gh&utm_campaign=taskclock-scheduled-jobs-ui-webapp)
 - [Bookswap Neighbourhood Book Exchange](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp) — open-source book marketplace platform in Full-stack app · [remix](https://cenius.ai/marketplace/p/bookswap-neighbourhood-book-exchange?ref=gh&utm_campaign=bookswap-neighbourhood-book-exchange-webapp)
 - [Sewing Bee Pattern Swap](https://github.com/Cenius-ai/sewing-bee-pattern-swap-spring-boot) — open-source marketplace platform in Spring Boot · [remix](https://cenius.ai/marketplace/p/sewing-bee-pattern-swap?ref=gh&utm_campaign=sewing-bee-pattern-swap-spring-boot)
 - [Stagehand](https://github.com/Cenius-ai/stagehand-phoenix) — open-source appointment scheduling system in Elixir/Phoenix · [remix](https://cenius.ai/marketplace/p/stagehand?ref=gh&utm_campaign=stagehand-phoenix)
@@ -221,6 +223,7 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Clockmaker Repair Bench](https://github.com/Cenius-ai/clockmaker-repair-bench-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/clockmaker-repair-bench?ref=gh&utm_campaign=clockmaker-repair-bench-webapp)
 - [Backupbeacon Backup Monitor](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/backupbeacon-backup-monitor?ref=gh&utm_campaign=backupbeacon-backup-monitor-webapp)
 - [Seed Swap Ledger](https://github.com/Cenius-ai/seed-swap-ledger-flask) — open-source monitoring dashboard in Flask · [remix](https://cenius.ai/marketplace/p/seed-swap-ledger?ref=gh&utm_campaign=seed-swap-ledger-flask)
 - [Stained Glass Restoration Desk](https://github.com/Cenius-ai/stained-glass-restoration-desk-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/stained-glass-restoration-desk?ref=gh&utm_campaign=stained-glass-restoration-desk-webapp)
