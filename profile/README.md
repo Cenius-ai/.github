@@ -221,6 +221,8 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Backupbeacon Backup Monitor](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/backupbeacon-backup-monitor?ref=gh&utm_campaign=backupbeacon-backup-monitor-webapp)
+- [Seed Swap Ledger](https://github.com/Cenius-ai/seed-swap-ledger-flask) — open-source monitoring dashboard in Flask · [remix](https://cenius.ai/marketplace/p/seed-swap-ledger?ref=gh&utm_campaign=seed-swap-ledger-flask)
 - [Stained Glass Restoration Desk](https://github.com/Cenius-ai/stained-glass-restoration-desk-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/stained-glass-restoration-desk?ref=gh&utm_campaign=stained-glass-restoration-desk-webapp)
 - [Hop Garden Picking Ledger](https://github.com/Cenius-ai/hop-garden-picking-ledger-webapp) — open-source garden monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/hop-garden-picking-ledger?ref=gh&utm_campaign=hop-garden-picking-ledger-webapp)
 - [Diskwatch SMART Health Monitor](https://github.com/Cenius-ai/diskwatch-smart-health-monitor-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/diskwatch-smart-health-monitor?ref=gh&utm_campaign=diskwatch-smart-health-monitor-webapp)
@@ -362,6 +364,7 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
+- [Changeloom Release Notes Hub](https://github.com/Cenius-ai/changeloom-release-notes-hub-astro) — open-source documentation site in Astro · [remix](https://cenius.ai/marketplace/p/changeloom-release-notes-hub?ref=gh&utm_campaign=changeloom-release-notes-hub-astro)
 - [Ukulele Orchestra Songbook](https://github.com/Cenius-ai/ukulele-orchestra-songbook-webapp) — open-source book music player app in Full-stack app · [remix](https://cenius.ai/marketplace/p/ukulele-orchestra-songbook?ref=gh&utm_campaign=ukulele-orchestra-songbook-webapp)
 - [Dyehouse](https://github.com/Cenius-ai/dyehouse-fastapi) — open-source recipe manager in FastAPI · [remix](https://cenius.ai/marketplace/p/dyehouse?ref=gh&utm_campaign=dyehouse-fastapi)
 - [Inkwell Dev Blog Theme](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro) — open-source garden blog platform in Astro · [remix](https://cenius.ai/marketplace/p/inkwell-dev-blog-theme?ref=gh&utm_campaign=inkwell-dev-blog-theme-astro)
