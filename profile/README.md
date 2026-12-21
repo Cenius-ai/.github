@@ -96,6 +96,7 @@ _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status 
 
 _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
+- [Bookswap Neighbourhood Book Exchange](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp) — open-source book marketplace platform in Full-stack app · [remix](https://cenius.ai/marketplace/p/bookswap-neighbourhood-book-exchange?ref=gh&utm_campaign=bookswap-neighbourhood-book-exchange-webapp)
 - [Sewing Bee Pattern Swap](https://github.com/Cenius-ai/sewing-bee-pattern-swap-spring-boot) — open-source marketplace platform in Spring Boot · [remix](https://cenius.ai/marketplace/p/sewing-bee-pattern-swap?ref=gh&utm_campaign=sewing-bee-pattern-swap-spring-boot)
 - [Stagehand](https://github.com/Cenius-ai/stagehand-phoenix) — open-source appointment scheduling system in Elixir/Phoenix · [remix](https://cenius.ai/marketplace/p/stagehand?ref=gh&utm_campaign=stagehand-phoenix)
 - [Zonebuddy Meeting Time Planner](https://github.com/Cenius-ai/zonebuddy-meeting-time-planner-nodejs) — open-source appointment scheduling system in Node.js · [remix](https://cenius.ai/marketplace/p/zonebuddy-meeting-time-planner?ref=gh&utm_campaign=zonebuddy-meeting-time-planner-nodejs)
@@ -220,6 +221,8 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Kiln Log](https://github.com/Cenius-ai/kiln-log-flask) — open-source monitoring dashboard in Flask · [remix](https://cenius.ai/marketplace/p/kiln-log?ref=gh&utm_campaign=kiln-log-flask)
+- [Throttlegate Rate Limit Console](https://github.com/Cenius-ai/throttlegate-rate-limit-console-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/throttlegate-rate-limit-console?ref=gh&utm_campaign=throttlegate-rate-limit-console-webapp)
 - [Bookbindery Signature Board](https://github.com/Cenius-ai/bookbindery-signature-board-webapp) — open-source book monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/bookbindery-signature-board?ref=gh&utm_campaign=bookbindery-signature-board-webapp)
 - [Retainr Cohort Explorer](https://github.com/Cenius-ai/retainr-cohort-explorer-julia) — open-source monitoring dashboard in Julia · [remix](https://cenius.ai/marketplace/p/retainr-cohort-explorer?ref=gh&utm_campaign=retainr-cohort-explorer-julia)
 - [Sinkhole Ad Block Query Log](https://github.com/Cenius-ai/sinkhole-ad-block-query-log-golang) — open-source monitoring dashboard in Go · [remix](https://cenius.ai/marketplace/p/sinkhole-ad-block-query-log?ref=gh&utm_campaign=sinkhole-ad-block-query-log-golang)
