@@ -96,6 +96,7 @@ _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status 
 
 _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
+- [Kayakroute](https://github.com/Cenius-ai/kayakroute-webapp) — open-source appointment scheduling system in Full-stack app · [remix](https://cenius.ai/marketplace/p/kayakroute?ref=gh&utm_campaign=kayakroute-webapp)
 - [Stampbook](https://github.com/Cenius-ai/stampbook-webapp) — open-source book marketplace platform in Full-stack app · [remix](https://cenius.ai/marketplace/p/stampbook?ref=gh&utm_campaign=stampbook-webapp)
 - [Taskclock Scheduled Jobs UI](https://github.com/Cenius-ai/taskclock-scheduled-jobs-ui-webapp) — open-source appointment scheduling system in Full-stack app · [remix](https://cenius.ai/marketplace/p/taskclock-scheduled-jobs-ui?ref=gh&utm_campaign=taskclock-scheduled-jobs-ui-webapp)
 - [Bookswap Neighbourhood Book Exchange](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp) — open-source book marketplace platform in Full-stack app · [remix](https://cenius.ai/marketplace/p/bookswap-neighbourhood-book-exchange?ref=gh&utm_campaign=bookswap-neighbourhood-book-exchange-webapp)
@@ -223,6 +224,7 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Focusbloom Deep Work Ledger](https://github.com/Cenius-ai/focusbloom-deep-work-ledger-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/focusbloom-deep-work-ledger?ref=gh&utm_campaign=focusbloom-deep-work-ledger-webapp)
 - [Clockmaker Repair Bench](https://github.com/Cenius-ai/clockmaker-repair-bench-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/clockmaker-repair-bench?ref=gh&utm_campaign=clockmaker-repair-bench-webapp)
 - [Backupbeacon Backup Monitor](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp) — open-source monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/backupbeacon-backup-monitor?ref=gh&utm_campaign=backupbeacon-backup-monitor-webapp)
 - [Seed Swap Ledger](https://github.com/Cenius-ai/seed-swap-ledger-flask) — open-source monitoring dashboard in Flask · [remix](https://cenius.ai/marketplace/p/seed-swap-ledger?ref=gh&utm_campaign=seed-swap-ledger-flask)
@@ -434,6 +436,7 @@ _Blogs, CMSs, galleries, podcasts, video and music apps._
 
 _Social feeds, forums, chat and community platforms._
 
+- [Threadline Topic Chat](https://github.com/Cenius-ai/threadline-topic-chat-webapp) — open-source chat application in Full-stack app · [remix](https://cenius.ai/marketplace/p/threadline-topic-chat?ref=gh&utm_campaign=threadline-topic-chat-webapp)
 - [Commons Forum Board](https://github.com/Cenius-ai/commons-forum-board-nodejs) — open-source social network app in Node.js · [remix](https://cenius.ai/marketplace/p/commons-forum-board?ref=gh&utm_campaign=commons-forum-board-nodejs)
 - [Iris](https://github.com/Cenius-ai/iris-fastapi) — open-source book social network app in FastAPI · [remix](https://cenius.ai/marketplace/p/iris?ref=gh&utm_campaign=iris-fastapi)
 - [TeamChat](https://github.com/Cenius-ai/teamchat-phoenix) — open-source chat application in Elixir/Phoenix · [remix](https://cenius.ai/marketplace/p/teamchat?ref=gh&utm_campaign=teamchat-phoenix)
