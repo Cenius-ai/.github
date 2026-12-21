@@ -23,6 +23,7 @@
 
 _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status pages._
 
+- [Lampwork Bead Bench](https://github.com/Cenius-ai/lampwork-bead-bench-webapp) — open-source admin panel in Full-stack app · [remix](https://cenius.ai/marketplace/p/lampwork-bead-bench?ref=gh&utm_campaign=lampwork-bead-bench-webapp)
 - [Harp Hire Rental Desk](https://github.com/Cenius-ai/harp-hire-rental-desk-webapp) — open-source admin panel in Full-stack app · [remix](https://cenius.ai/marketplace/p/harp-hire-rental-desk?ref=gh&utm_campaign=harp-hire-rental-desk-webapp)
 - [Donorbase Nonprofit CRM](https://github.com/Cenius-ai/donorbase-nonprofit-crm-spring-boot) — open-source CRM system in Spring Boot · [remix](https://cenius.ai/marketplace/p/donorbase-nonprofit-crm?ref=gh&utm_campaign=donorbase-nonprofit-crm-spring-boot)
 - [Rsvpkit Event Guest List](https://github.com/Cenius-ai/rsvpkit-event-guest-list-php) — open-source CRM system in PHP · [remix](https://cenius.ai/marketplace/p/rsvpkit-event-guest-list?ref=gh&utm_campaign=rsvpkit-event-guest-list-php)
@@ -219,6 +220,7 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
+- [Bookbindery Signature Board](https://github.com/Cenius-ai/bookbindery-signature-board-webapp) — open-source book monitoring dashboard in Full-stack app · [remix](https://cenius.ai/marketplace/p/bookbindery-signature-board?ref=gh&utm_campaign=bookbindery-signature-board-webapp)
 - [Retainr Cohort Explorer](https://github.com/Cenius-ai/retainr-cohort-explorer-julia) — open-source monitoring dashboard in Julia · [remix](https://cenius.ai/marketplace/p/retainr-cohort-explorer?ref=gh&utm_campaign=retainr-cohort-explorer-julia)
 - [Sinkhole Ad Block Query Log](https://github.com/Cenius-ai/sinkhole-ad-block-query-log-golang) — open-source monitoring dashboard in Go · [remix](https://cenius.ai/marketplace/p/sinkhole-ad-block-query-log?ref=gh&utm_campaign=sinkhole-ad-block-query-log-golang)
 - [Letterpress Print Shop Orders](https://github.com/Cenius-ai/letterpress-print-shop-orders-golang) — open-source book monitoring dashboard in Go · [remix](https://cenius.ai/marketplace/p/letterpress-print-shop-orders?ref=gh&utm_campaign=letterpress-print-shop-orders-golang)
@@ -354,6 +356,7 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
+- [Ukulele Orchestra Songbook](https://github.com/Cenius-ai/ukulele-orchestra-songbook-webapp) — open-source book music player app in Full-stack app · [remix](https://cenius.ai/marketplace/p/ukulele-orchestra-songbook?ref=gh&utm_campaign=ukulele-orchestra-songbook-webapp)
 - [Dyehouse](https://github.com/Cenius-ai/dyehouse-fastapi) — open-source recipe manager in FastAPI · [remix](https://cenius.ai/marketplace/p/dyehouse?ref=gh&utm_campaign=dyehouse-fastapi)
 - [Inkwell Dev Blog Theme](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro) — open-source garden blog platform in Astro · [remix](https://cenius.ai/marketplace/p/inkwell-dev-blog-theme?ref=gh&utm_campaign=inkwell-dev-blog-theme-astro)
 - [Quillpath Product Docs Portal](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro) — open-source documentation site in Astro · [remix](https://cenius.ai/marketplace/p/quillpath-product-docs-portal?ref=gh&utm_campaign=quillpath-product-docs-portal-astro)
